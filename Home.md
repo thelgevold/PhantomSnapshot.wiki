@@ -1,10 +1,11 @@
+WebPageSnapshotJS
 Convert your web pages to PDF, JPG or PNG
 
-SnapshotJS is a PhantomJS script for converting web pages to PDF, JPG or PNG.
+WebPageSnapshotJS is a PhantomJS script for converting web pages to PDF, JPG or PNG.
 
-Just specify the url to your web page, and SnapshotJS will take a snapshot of it!
+Just specify the url to your web page, and WebPageSnapshotJS will take a snapshot of it!
 
-SnapshotJS runs as a PhantomJS server.
+WebPageSnapshotJS runs as a PhantomJS server.
 
 Launch the server through phantomJS and specify your host url + port
 
