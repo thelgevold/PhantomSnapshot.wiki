@@ -9,6 +9,6 @@ PhantomSnapshot runs as a PhantomJS server.
 
 Launch the server through phantomJS and specify your host url + port
 
-Example: phantomjs snapshotJS.js 127.0.0.1:8080
+Example: phantomjs PhantomSnapshot.js 127.0.0.1:8080
 
 Licence: The MIT License (MIT)
